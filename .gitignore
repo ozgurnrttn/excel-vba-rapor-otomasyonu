@@ -1,0 +1,7 @@
+*.xlsm
+~$*
+online_retail_II.xlsx
+data/
+raporlar/
+beklenen.json
+__pycache__/
