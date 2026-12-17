@@ -4,6 +4,17 @@ Ham satış dosyasını okuyan, satırları sınıflandıran, aylık raporu (KPI
 
 Vaka çalışması: https://ozgurnurettinozturk.com/excel-vba-rapor-otomasyonu
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | Aylık satış raporu her ay aynı adımlarla elle hazırlanıyor: zaman alıyor, unutulan bir filtre de rakamları sessizce değiştiriyor. |
+| **Yaklaşım** | 541.910 satırlık satış verisini tek seferde belleğe alan, her satırı satış, iade, hizmet ya da geçersiz olarak sınıflandıran, raporu kurup PDF'e çeviren bir Excel VBA makrosu yazdım; aynı kuralları Python'da bağımsız olarak yazıp sonuçları karşılaştırdım. |
+| **Bulgu** | 13 aylık rapor ve PDF'leri 26,8 saniyede hazırlanıyor; 78 rakamın hepsi Python ile birebir tuttu. Aralık 2011'de yedi katına çıkmış görünen iade ise tek bir müşterinin aynı gün iptal ettiği büyük siparişten geliyor. |
+| **Önerilen aksiyon** | Aylık raporu tek tuşla üretmek ve rakamları düzenli olarak bağımsız bir hesapla doğrulamak; rapordaki ani sıçramaları yayımlamadan önce ürün ve müşteri kırılımıyla kontrol etmek. |
+<!-- /ozet -->
+
 ## Sonuçlar
 
 | | |
